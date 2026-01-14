@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip:*)",
+      "Bash(python:*)",
+      "Bash(set STREAMLIT_SERVER_HEADLESS=true)",
+      "Bash(Delete corrupted file)",
+      "Bash(ls:*)",
+      "Bash(set:*)",
+      "Bash(streamlit run:*)",
+      "Bash(timeout:*)",
+      "Bash(ping:*)",
+      "Bash(git --version)",
+      "Bash(git config:*)",
+      "Bash(gh --version)",
+      "Bash(git init)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
